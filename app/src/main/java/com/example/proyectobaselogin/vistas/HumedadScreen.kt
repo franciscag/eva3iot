@@ -11,8 +11,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.google.firebase.database.*
 
-// BORRAR ESTE MENSAJE DESPUES ↓↓
-// HICE MUCHAS MODIFICACIONES -- RECOMENDACION COPIAR Y PEGAR
+
 
 @Composable
 fun Advertencia01(texto: String) {

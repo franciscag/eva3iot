@@ -72,7 +72,7 @@ fun TemperaturaScreen(onBackToMenu: () -> Unit) {
                 colors = CardDefaults.cardColors(containerColor = Color(0xFF673AB7))
             ) {
                 Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-                    // EL .1f PERMITE CORTAR LOS DECIMALES
+                    
                     Text("${"%.1f".format(temperatura)}°C", style = MaterialTheme.typography.headlineLarge, color = Color.White)
                 }
             }
